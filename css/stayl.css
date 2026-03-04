@@ -1,0 +1,260 @@
+body {
+  margin: 0;
+}
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+}
+
+
+
+.my-nav .nav-link{
+  color: #fff;
+  position: relative;
+  
+}
+
+
+.my-nav .nav-link.active::after{
+
+  content: "";
+  background-color: #fff;
+  width: 100%;
+  height: 1.5px;
+  bottom: 0;
+  left: 0;
+  position: absolute;
+  
+}
+.my-nav .nav-link::after{
+
+  content: "";
+  background-color: #fff;
+  width: 0;
+  height: 1.5px;
+  bottom: 0;
+  left: 0;
+  position: absolute;
+  transition: width .5s ;
+}
+.my-nav .nav-link:hover::after{
+  width: 100%;
+}
+
+header{
+  background-image: linear-gradient(rgba(0,0,0,0.5)) , url(../image/imgi_12_hero-bg.jpg);
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+}
+
+
+.content h5{
+  position: relative;
+}
+.content h5::after{
+
+  content: "";
+  background-color: #0078FF;
+  width: 130px;
+  height: 3px;
+  bottom: 0;
+  left: 0;
+  position: absolute;
+}
+
+
+
+
+
+.item .progress{
+  border-radius: 0;
+  height: .7rem;
+  background-color: #CDE1F8;
+}
+
+
+ .main-titel{
+  position: relative;
+}
+ .main-titel::after{
+  content: "";
+  width: 50px;
+  height: 5px;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50% , -50%);
+  position: absolute;
+  background-color: #0078FF;
+}
+
+.Services .box{
+  border-radius: 1rem !important;
+  margin-bottom: 3rem;
+  background-color: #fff;
+}
+.Services .box .box-ico span{
+  width: 6.25rem;
+  height:  6.25rem;
+  border-radius: 50%;
+  transition: color .5s , background-color .5s ,box-shadow .5s ;
+  box-shadow: 0 0 0 10px #0078FF;
+}
+
+.Services .box:hover span {
+  color:#fff;
+  background-color: #0078FF;
+  box-shadow: 0 0 0 10px #CDE1F8;
+}
+
+
+
+
+.data{
+
+  background-image: linear-gradient( rgba(0,78,1000,0.8)) , url(../image/imgi_13_counters-bg.jpg);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+
+.data .box .box-ico span{
+  width: 3.125rem;
+  height:  3.125rem;
+  border-radius: 50%;
+  transition: color .5s , background-color .5s ,box-shadow .5s ;
+  box-shadow: 0 0 0 10px #CDE1F8;
+  color: #fff;
+}
+
+
+
+.protfolio span{
+  font-size: .8rem;
+}
+
+.protfolio .box{
+  overflow: hidden;
+}
+
+.protfolio  .box:hover img    {
+  overflow: hidden;
+  transition:transform .5s;
+}
+.protfolio  .box:hover img    {
+  transform: scale(1.1);
+}
+
+
+.carouseler img{
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+}
+.carouseler .two{
+  width: 150px;
+  height: 180px;
+  border-radius: 50%;
+}
+.carouseler{
+  background-image:linear-gradient( rgba(0,78,1000,0.8)) , url(../image/imgi_14_overlay-bg.jpg);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+.carousel-indicators [data-bs-target]{
+  width: .75rem;
+  height: .75rem;
+  border-radius: 50%;
+}
+
+
+.Blog .badge{
+  position: absolute;
+  top: -11% ;
+  left:50% ;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+
+.Blog .col-md-6 .card img{
+  cursor: pointer;
+}
+.Blog .card-footer  img{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  vertical-align:middle;
+}
+.Blog .card-footer .col-8   {
+  cursor: pointer;
+  transition: color .5s;
+}
+.Blog .card-footer  span {
+  font-size: 16px;
+}
+
+.Blog .card-footer .col-8:hover {
+  color: #0078FF;
+}
+
+
+.Blog .card-body .card-title a{
+  color: black;
+  transition: color .5s;
+}
+.Blog .card-body .card-title:hover a{
+  color: #0078FF;
+}
+
+.Contact {
+background-image:linear-gradient( rgba(0,78,1000,0.8)) , url(../image/imgi_14_overlay-bg.jpg);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+
+
+}
+
+.Contact input{
+  padding: 10px 15px;
+}
+
+
+.Contact .social  span  {
+  width: 2rem;
+  height:  2rem;
+  
+  
+  
+  
+}
+.Contact .social  span a {
+  width: 3rem;
+  height:  3rem;
+  border-radius: 50%;
+  transition: color .5s , background-color .5s ,box-shadow .5s ;
+  box-shadow: 0 0 0 3px #0078FF; 
+  color: black; 
+  
+}
+.Contact .social  span a{
+  
+ 
+  text-decoration: none;
+  color: black;
+}
+
+.Contact .social span a:hover  {
+  color: #fff;
+  background-color: #0078FF;
+  box-shadow: 0 0 0 3px #CDE1F8;
+}
+
+footer{
+  background-color: #0062D3;
+}
+
